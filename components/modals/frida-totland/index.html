@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Confirm Dialog</title>
+    <title>Verify E-mail Modal</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -18,10 +18,15 @@
         aria-modal="true"
       >
         <h2 class="modal__title" id="modalTitle">Enter your e-mail</h2>
-        <input type="email" class="modal__input" placeholder="e-mail" />
+        <input
+          type="email"
+          class="modal__input"
+          aria-label="E-mail"
+          placeholder="e-mail"
+        />
         <div class="modal__actions">
-          <button class="modal__btn modal__btn--cancel" id="cancelBtn">
-            Cancel
+          <button class="modal__close" id="cancelBtn" aria-label="Close">
+            ×
           </button>
           <button class="modal__btn modal__btn--confirm" id="confirmBtn">
             Submit

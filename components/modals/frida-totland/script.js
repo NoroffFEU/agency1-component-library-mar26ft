@@ -14,7 +14,7 @@ function closeModal() {
 openBtn.addEventListener("click", openModal);
 cancelBtn.addEventListener("click", closeModal);
 confirmBtn.addEventListener("click", function () {
-  alert("Account deleted (just a demo!)");
+  alert("E-mail verified (just a demo!)");
   closeModal();
 });
 

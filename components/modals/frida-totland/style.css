@@ -18,7 +18,7 @@ body {
   font-size: 0.95rem;
   font-weight: 600;
   color: #fff;
-  background: #dc3545;
+  background: #137c72;
   border: none;
   border-radius: 3px;
   cursor: pointer;
@@ -26,7 +26,7 @@ body {
 }
 
 .open-modal-btn:hover {
-  background: #c82333;
+  background: #135e57;
 }
 
 /* Overlay */
@@ -50,18 +50,19 @@ body {
 
 /* Modal box */
 .modal {
+  position: relative;
   background: #fff;
   border-radius: 5px;
   padding: 32px;
   width: 90%;
   max-width: 400px;
-  transform: scale(0.9) translateY(20px);
-  transition: transform 0.25s ease;
+  transform: translateY(100vh);
+  transition: transform 0.4s ease;
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
 }
 
 .modal-overlay.active .modal {
-  transform: scale(1) translateY(0);
+  transform: translateY(0);
 }
 
 .modal__title {
@@ -72,11 +73,14 @@ body {
 
 .modal__input {
   display: block;
-  width: 100%;            
+  width: 100%;
   margin: 14px auto 24px;
   padding: 10px 12px;
   font-size: 0.9rem;
   color: #555;
+  background-color: #e9ecef;
+  border: none;
+  border-bottom: solid 2px #137c72;
 }
 
 .modal__actions {
@@ -95,20 +99,21 @@ body {
   transition: background 0.2s ease;
 }
 
-.modal__btn--cancel {
-  color: #555;
-  background: #e9ecef;
-}
-
-.modal__btn--cancel:hover {
-  background: #dee2e6;
+.modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
 }
 
 .modal__btn--confirm {
   color: #fff;
-  background: #dc3545;
+  background: #137c72;
 }
 
 .modal__btn--confirm:hover {
-  background: #c82333;
+  background: #135e57;
 }
