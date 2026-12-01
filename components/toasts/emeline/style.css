@@ -37,6 +37,8 @@ body {
 }
 
 .toast {
+  display: flex;
+  align-items: center;
   background-color: #000000;
   color: #fff;
   font-size: 16px;
@@ -67,4 +69,15 @@ body {
 .toast.warning {
   background-color: rgb(255, 255, 138);
   color: black;
+}
+
+.close-btn {
+  background: none;
+  color: #fff;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.close-btn:hover {
+  color: #f70000;
 }

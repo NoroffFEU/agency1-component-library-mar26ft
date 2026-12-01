@@ -1,35 +1,42 @@
-const toastContainer = document.getElementById('toastContainer');
-const showToastBtn = document.getElementById('showToast');
+const toastContainer = document.getElementById("toastContainer");
+const showToastBtn = document.getElementById("showToast");
 
-function showToast(message, type = 'default') {
-  const toast = document.createElement('div');
-  toast.classList.add('toast');
+function showToast(message, type = "default") {
+  const toast = document.createElement("div");
+  toast.classList.add("toast");
   toast.textContent = message;
 
-  if (type === 'success') {
-    toast.classList.add('success');
-  } else if (type === 'error') {
-    toast.classList.add('error');
-  } else if (type === 'warning') {
-    toast.classList.add('warning');
+  if (type === "success") {
+    toast.classList.add("success");
+  } else if (type === "error") {
+    toast.classList.add("error");
+  } else if (type === "warning") {
+    toast.classList.add("warning");
   }
+  const closeBtn = document.createElement("button");
+  closeBtn.textContent = "X";
+  closeBtn.classList.add("close-btn");
+  closeBtn.addEventListener("click", () => {
+    removeToast(toast);
+  });
+  toast.appendChild(closeBtn);
 
   toastContainer.appendChild(toast);
-  
-  setTimeout(() => {
-    toast.classList.add('show');  
-    
-    setTimeout(() => {
-      toast.classList.remove('show');
 
-      setTimeout(() => {
-        toast.remove();
-      }, 300);
-    }, 3700);
+  setTimeout(() => {
+    toast.classList.add("show");
   }, 10);
 
+  setTimeout(() => {
+    removeToast(toast);
+  }, 3700);
 }
 
-showToastBtn.addEventListener('click', () => {
-  showToast('This is a default toast message!', 'default'); // Edit this message to your own message, and change the type to 'success', 'error', or 'warning' as needed. If the second argument is left blank it is automatically set to 'default'.
+function removeToast(toast) {
+  toast.classList.remove("show");
+  toast.remove();
+}
+
+showToastBtn.addEventListener("click", () => {
+  showToast("This is a default toast message!", "default");
 });
