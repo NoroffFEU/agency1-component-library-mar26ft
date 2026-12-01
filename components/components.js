@@ -71,6 +71,7 @@ const COMPONENTS = {
   ],
   toasts: [
     { name: "Toast Notification", folder: "example-success", author: "Example" },
+    { name: "Different Toast Notifications", folder: "emeline", author: "Emeline Sønsteby" },    
   ],
   tooltips: [
     { name: "Hover Tooltip", folder: "example-hover", author: "Example" },
