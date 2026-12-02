@@ -16,6 +16,7 @@ function showToast(message, type = "default") {
   const closeBtn = document.createElement("button");
   closeBtn.textContent = "X";
   closeBtn.classList.add("close-btn");
+  closeBtn.setAttribute("aria-label", "Close notification")
   closeBtn.addEventListener("click", () => {
     removeToast(toast);
   });
