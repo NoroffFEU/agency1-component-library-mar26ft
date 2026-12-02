@@ -29,7 +29,7 @@ function showToast(message, type = "default") {
 
   setTimeout(() => {
     removeToast(toast);
-  }, 3700);
+  }, 4000);
 }
 
 function removeToast(toast) {
