@@ -73,11 +73,13 @@ body {
 
 .close-btn {
   background: none;
-  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  color: inherit;
   cursor: pointer;
   margin-left: 10px;
 }
 
 .close-btn:hover {
-  color: #f70000;
+  transform: scale(1.2);
 }
