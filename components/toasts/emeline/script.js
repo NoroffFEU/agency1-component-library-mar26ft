@@ -16,7 +16,7 @@ function showToast(message, type = "default") {
   const closeBtn = document.createElement("button");
   closeBtn.textContent = "X";
   closeBtn.classList.add("close-btn");
-  closeBtn.setAttribute("aria-label", "Close notification")
+  closeBtn.setAttribute("aria-label", "Close notification");
   closeBtn.addEventListener("click", () => {
     removeToast(toast);
   });
@@ -31,15 +31,26 @@ function showToast(message, type = "default") {
   setTimeout(() => {
     removeToast(toast);
   }, 4000);
-};
+}
 
 function removeToast(toast) {
   toast.classList.remove("show");
   setTimeout(()=> {
     toast.remove();
   }, 500);
-};
+}
+
+const demoToasts = [
+    { type: "default", message: "This is a default message" },
+    { type: "success", message: "This is a success message" },
+    { type: "error", message: "This is an error message" },
+    { type: "warning", message: "This is a warning message" },
+];
+
+let demoIndex = 0;
 
 showToastBtn.addEventListener("click", () => {
-  showToast("This is a default toast message!", "default");
+  const current = demoToasts[demoIndex];
+  showToast(current.message, current.type);
+  demoIndex = (demoIndex + 1) % demoToasts.length;
 });

@@ -35,6 +35,8 @@ Simple black and white design. The toast and the demo button have matching desig
 
 The background color changes for each message type. Text and the close button are black on the colored toasts and white on the default toast, so they keep good contrast.
 
+The demo button cycles through all four toast types (default, success, error and warning) on each click, so every style can be seen without using the console.
+
 The close button has no border, and on hover it grows slightly instead of changing color, so the hover effect is visible on every toast type.
 
 The toast fades and slides in when it appears, and fades and slides out when it is removed, whether it is closed by the user or by the timer.
