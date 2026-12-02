@@ -30,12 +30,14 @@ function showToast(message, type = "default") {
   setTimeout(() => {
     removeToast(toast);
   }, 4000);
-}
+};
 
 function removeToast(toast) {
   toast.classList.remove("show");
-  toast.remove();
-}
+  setTimeout(()=> {
+    toast.remove();
+  }, 500);
+};
 
 showToastBtn.addEventListener("click", () => {
   showToast("This is a default toast message!", "default");
