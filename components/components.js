@@ -47,6 +47,7 @@ const COMPONENTS = {
   ],
   modals: [
     { name: "Confirm Dialog", folder: "example-confirm", author: "Example" },
+    { name: "Verify Email Modal", folder: "frida-totland", author: "Frida Totland"}
   ],
   navbars: [
     { name: "Top Navigation", folder: "example-top", author: "Example" },
