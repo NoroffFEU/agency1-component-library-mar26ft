@@ -19,7 +19,7 @@ The modal opens when the trigger button is clicked. It closes when the user:
 - clicks the × button
 - presses the Escape key
 - clicks the dark overlay outside the modal
-- clicks Submit
+- clicks Submit with a valid email address, then dismisses the demo alert
 
 ## Structure
 
@@ -48,11 +48,12 @@ The component follows a BEM-style naming scheme:
 - Escape closes the modal for keyboard users
 - The modal slides up from the bottom, while the backdrop fades in at the same time
 - The modal is `90%` wide with a `400px` max width, so it fits small screens
+- Submit uses native browser validation to require a valid email format before showing the demo alert
 
 ## Known limitations
 
 - Focus is not moved into the modal when it opens, and it is not trapped inside it, so Tab can reach elements behind the modal
 - When closed, the modal is hidden with `opacity` and `pointer-events` only, so its input and buttons can still receive keyboard focus
-- Submit does not validate the input. It shows the "verified" alert even if the field is empty or invalid
+- Email validation checks the format only. It does not verify that the address exists
 - The Submit action only shows an alert (demo behavior)
 - No stacking support for multiple modals
