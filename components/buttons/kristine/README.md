@@ -24,12 +24,11 @@ Open index.html to view all nine combinations and disabled examples.
 - Beige and plum colors provide a consistent visual style.
 - Separate variant and size classes make buttons reusable.
 - Native buttons support keyboard interaction and disabled behavior.
-- Hover styles apply only to enabled buttons.
+- Hover and active styles apply only to enabled buttons.
 - A visible focus outline supports keyboard navigation.
 - Flexbox wrapping adapts the demo to smaller screens.
 - Transitions respect reduced motion preferences.
+- Simple counter to show clicks
 
 ## Known limitations
 
-- Demo buttons have no click actions attached.
-- The functionality will be added during the next stage.

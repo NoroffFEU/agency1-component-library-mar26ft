@@ -67,6 +67,22 @@ h2 {
         color 200ms ease;
 }
 
+.button:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+.click-counter {
+    display: flex;
+    justify-content: center;
+    color: #642d3e;
+    border: 1px solid #ddcbbe;
+    border-radius: 6px;
+    padding: 12px 12px;
+    font-family: inherit;
+    font-weight: 600;
+    background: #fffaf4;
+}
+
 /* Sizes */
 
 .button--small {
