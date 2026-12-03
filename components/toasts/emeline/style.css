@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 200px;
+  margin-left: 100px;
+  width: 200px;
+}
+
+
+.demo-btn {
+  background-color: #fff;
+  border: 2px solid black;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 50px;
+  margin-top: 20px;
+  min-width: 100%
+}
+
+.demo-btn:hover {
+  background-color: black;
+  color: #fff;
+  cursor: pointer;
+}
+
+#toastContainer {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  background-color: #000000;
+  color: #fff;
+  font-size: 16px;
+  padding: 16px;
+  margin-bottom: 10px;
+  border-radius: 50px;
+  gap: 10px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.5s, transform 0.5s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast.success {
+  background-color: rgb(124, 255, 124);
+  color: black;
+}
+
+.toast.error {
+  background-color: rgb(255, 79, 79);
+  color: black;
+}
+
+.toast.warning {
+  background-color: rgb(255, 255, 138);
+  color: black;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  padding: 4px 8px;
+  color: inherit;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.close-btn:hover {
+  transform: scale(1.2);
+}
