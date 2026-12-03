@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3eadf;
+    color: #493b36;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1,
+h2 {
+    color: #642d3e;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+h1 {
+    margin: 0 0 32px;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+    margin: 0 0 20px;
+    font-size: 1.5rem;
+}
+
+.button-section {
+    margin-bottom: 24px;
+    padding: 24px;
+    background: #fffaf4;
+    border: 1px solid #ddcbbe;
+    border-radius: 12px;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    font-family: inherit;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    cursor: pointer;
+    transition: 
+        background-color 200ms ease,
+        border-color 200ms ease,
+        color 200ms ease;
+}
+
+.button:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+.click-counter {
+    display: flex;
+    justify-content: center;
+    color: #642d3e;
+    border: 1px solid #ddcbbe;
+    border-radius: 6px;
+    padding: 12px 12px;
+    font-family: inherit;
+    font-weight: 600;
+    background: #fffaf4;
+}
+
+/* Sizes */
+
+.button--small {
+    padding: 6px 12px;
+    font-size: 0.875rem;
+}
+
+.button--medium {
+    padding: 10px 20px;
+    font-size: 1rem;
+}
+
+.button--large {
+    padding: 14px 28px;
+    font-size: 1.125rem;
+}
+
+/* Variants */ 
+
+.button--primary {
+    background: #642d3e;
+    color: #fffaf4;
+}
+
+.button--primary:hover:not(:disabled) {
+    background-color: #482030;
+}
+
+.button--secondary {
+    background: #ead8d0;
+    color: #642d3e;
+}
+
+.button--secondary:hover:not(:disabled) {
+    background: #ddc1b5;
+}
+
+.button--outline {
+    background: transparent;
+    border-color: #642d3e;
+    color: #642d3e;
+}
+
+.button--outline:hover:not(:disabled) {
+    background: #642d3e;
+    color: #fffaf4;
+}
+
+/* Keyboard focus */ 
+
+.button:focus-visible {
+    outline: 3px solid #642d3e;
+    outline-offset: 4px;
+}
+
+/* Disabled state */
+
+.button:disabled {
+    background: #e5e0db;
+    border-color: #b8afa8;
+    color: #6b625c;
+    cursor: not-allowed;
+}
+
+/* Reduced motion */ 
+
+@media (prefers-reduced-motion: reduce) {
+    .button {
+        transition: none;
+    }
+}
