@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <title>STØY / 26 — Sunset</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>/* latin-ext */
+@font-face {
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/archivo-black-400-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/archivo-black-400-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-400-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-400-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-500-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-500-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/oswald-300-400-500-600-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-300-400-500-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+  <style>
+    :root {
+      --bg: #160a12;
+      --cyan: #ff7a33;
+      --pink: #1ecf9a;
+      --white: #fff2ea;
+      --card: #ece7dd;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: "Space Grotesk", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ───────────────────────────────────────────────────────────────
+       SECTION 1 — NEON HERO
+       Transparent, glowing, slightly tilted STØY / 26 over a B&W crowd.
+       Inspiration:
+         Neon text technique : https://css-tricks.com/how-to-create-neon-text-with-css/
+         text fill + stroke  : https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-text-stroke
+         pulse via @keyframes: https://codepen.io/search/pens?q=neon%20pulse
+       ─────────────────────────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 64px 32px;
+    }
+
+    /* B&W crowd photo */
+    .hero__bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: #160a12;
+      overflow: hidden;
+    }
+    .hero__bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+      filter: grayscale(1) sepia(.6) saturate(1.55) hue-rotate(328deg) contrast(1.02) brightness(.98);
+      display: block;
+    }
+    /* darkening + vignette so neon reads against the photo */
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, rgba(30,207,154,.30) 0%, transparent 34%, rgba(255,122,51,.20) 100%),
+        radial-gradient(60% 48% at 50% 44%, rgba(22,10,18,.5) 0%, rgba(22,10,18,.18) 55%, rgba(22,10,18,0) 78%),
+        linear-gradient(180deg, rgba(22,10,18,.35) 0%, rgba(22,10,18,0) 40%, rgba(22,10,18,.55) 100%);
+    }
+    /* faint scanlines for the "screen" feel */
+    .hero__scan {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      opacity: .35;
+      background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 4px);
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      transform: rotate(-4deg);
+    }
+
+    .hero__eyebrow {
+      font-family: "DM Mono", monospace;
+      font-size: clamp(11px, 1.3vw, 14px);
+      letter-spacing: .5em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      text-shadow: 0 0 10px var(--cyan);
+      margin: 0 0 clamp(20px, 4vw, 40px);
+      opacity: .9;
+    }
+
+    /* The neon wordmark: transparent fill, glowing stroke, slow pulse. */
+    .neon {
+      font-family: "Archivo Black", sans-serif;
+      color: transparent;
+      -webkit-text-stroke: 2px rgba(255,255,255,.92);
+      letter-spacing: -.02em;
+      line-height: .82;
+      margin: 0;
+      animation: neonPulse 5s ease-in-out infinite;
+      will-change: filter, opacity;
+    }
+    .neon--stoy {
+      font-size: clamp(96px, 26vw, 360px);
+    }
+    .neon--26 {
+      font-size: clamp(64px, 15vw, 200px);
+      -webkit-text-stroke-width: 2px;
+      margin-top: clamp(4px, 1vw, 14px);
+    }
+    .neon--26 .slash { color: var(--pink); -webkit-text-stroke: 0; }
+
+    @keyframes neonPulse {
+      0%, 100% {
+        opacity: .9;
+        filter:
+          drop-shadow(0 0 4px rgba(255,255,255,.9))
+          drop-shadow(0 0 14px var(--cyan))
+          drop-shadow(0 0 34px var(--cyan))
+          drop-shadow(0 0 60px rgba(255,122,51,.5));
+      }
+      50% {
+        opacity: 1;
+        filter:
+          drop-shadow(0 0 7px #fff)
+          drop-shadow(0 0 24px var(--cyan))
+          drop-shadow(0 0 54px var(--cyan))
+          drop-shadow(0 0 96px rgba(255,122,51,.7));
+      }
+    }
+    /* the "26" line leans on the pink tube */
+    .neon--26 {
+      animation-name: neonPulsePink;
+    }
+    @keyframes neonPulsePink {
+      0%, 100% {
+        opacity: .9;
+        filter:
+          drop-shadow(0 0 4px rgba(255,255,255,.9))
+          drop-shadow(0 0 14px var(--pink))
+          drop-shadow(0 0 32px var(--pink))
+          drop-shadow(0 0 56px rgba(30,207,154,.5));
+      }
+      50% {
+        opacity: 1;
+        filter:
+          drop-shadow(0 0 7px #fff)
+          drop-shadow(0 0 22px var(--pink))
+          drop-shadow(0 0 50px var(--pink))
+          drop-shadow(0 0 90px rgba(30,207,154,.7));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .neon { animation: none;
+        filter: drop-shadow(0 0 6px #fff) drop-shadow(0 0 20px var(--cyan)) drop-shadow(0 0 44px var(--cyan)); }
+      .neon--26 { filter: drop-shadow(0 0 6px #fff) drop-shadow(0 0 20px var(--pink)) drop-shadow(0 0 44px var(--pink)); }
+    }
+
+    .hero__sub {
+      position: relative;
+      z-index: 3;
+      margin-top: clamp(36px, 6vw, 64px);
+      font-family: "DM Mono", monospace;
+      font-size: clamp(12px, 1.4vw, 15px);
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: rgba(255,242,234,.82);
+      text-align: center;
+    }
+
+    /* scroll cue */
+    .hero__cue {
+      position: absolute;
+      bottom: 26px; left: 50%; transform: translateX(-50%);
+      z-index: 3;
+      font-family: "DM Mono", monospace;
+      font-size: 11px; letter-spacing: .3em; text-transform: uppercase;
+      color: rgba(255,242,234,.5);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      animation: cueBob 2.4s ease-in-out infinite;
+    }
+    @keyframes cueBob { 0%,100%{transform:translate(-50%,0)} 50%{transform:translate(-50%,6px)} }
+
+    /* ───────────────────────────────────────────────────────────────
+       SECTION 2 — LINEUP GRID
+       Off-white cards; on hover a gradient border lights up (cyan at the
+       top-left, pink at the bottom-right) with a matching directional glow.
+       An ⓘ button opens a modal with the artist image + a short bio.
+       Inspiration:
+         Gradient border (mask trick): https://css-tricks.com/gradient-borders-in-css/
+         Hover glow border           : https://codepen.io/search/pens?q=gradient%20border%20glow
+         Bento / asymmetric grid     : https://codepen.io/search/pens?q=bento%20grid
+         Accessible modal pattern    : https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/
+       ─────────────────────────────────────────────────────────────── */
+    .lineup {
+      position: relative;
+      z-index: 1;
+      background: var(--bg);
+      padding: clamp(64px, 10vw, 130px) clamp(24px, 5vw, 80px) clamp(72px, 9vw, 120px);
+    }
+    .lineup__head {
+      display: flex; justify-content: space-between; align-items: baseline;
+      gap: 20px; flex-wrap: wrap;
+      margin-bottom: clamp(28px, 4vw, 52px);
+    }
+    .lineup__title {
+      margin: 0;
+      font-family: "Archivo Black", sans-serif;
+      font-size: clamp(44px, 8vw, 92px);
+      letter-spacing: -.03em; line-height: .9;
+      color: var(--white);
+    }
+    .lineup__title em {
+      font-style: normal; color: transparent;
+      -webkit-text-stroke: 2px var(--cyan);
+    }
+    .lineup__meta {
+      font-family: "DM Mono", monospace; font-size: clamp(11px, 1.2vw, 13px);
+      letter-spacing: .22em; text-transform: uppercase; color: rgba(255,242,234,.55);
+    }
+
+    .grid { display: grid; gap: 14px; }
+    .grid--head { grid-template-columns: 1fr 1fr; }
+    .grid--support { grid-template-columns: repeat(4, 1fr); margin-top: 14px; }
+
+    .card {
+      position: relative;
+      display: flex; flex-direction: column; gap: 4px;
+      background: var(--card);
+      color: #15141a;
+      border-radius: 11px;
+      padding: clamp(13px, 1.3vw, 18px) clamp(15px, 1.6vw, 20px);
+      transition: transform .3s ease, box-shadow .4s ease;
+      isolation: isolate;
+    }
+    /* gradient border, hidden until hover */
+    .card::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit;
+      padding: 2px;
+      background: linear-gradient(135deg, var(--cyan) 0%, #b9a0c9 50%, var(--pink) 100%);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+              mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor; mask-composite: exclude;
+      opacity: 0; transition: opacity .35s ease; pointer-events: none; z-index: 2;
+    }
+    .card:hover { transform: translateY(-3px);
+      box-shadow: -9px -9px 32px rgba(255,122,51,.42), 9px 9px 32px rgba(30,207,154,.42); }
+    .card:hover::after { opacity: 1; }
+
+    .card__row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .card__name {
+      font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase;
+      letter-spacing: .005em; line-height: 1; margin: 0;
+    }
+    .card--head .card__name { font-size: clamp(26px, 2.8vw, 40px); }
+    .card--support .card__name { font-size: clamp(19px, 2vw, 27px); }
+    .card__sub {
+      font-family: "DM Mono", monospace; font-size: 11px;
+      letter-spacing: .1em; text-transform: uppercase; color: rgba(21,20,26,.6);
+    }
+
+    .info-btn {
+      flex: none; width: 24px; height: 24px; border-radius: 50%;
+      border: 1.5px solid rgba(21,20,26,.3); background: transparent;
+      color: #15141a; cursor: pointer; display: grid; place-items: center;
+      font-family: "DM Mono", monospace; font-size: 12px; font-style: italic; font-weight: 700;
+      transition: background .2s, color .2s, border-color .2s, transform .2s;
+    }
+    .info-btn:hover { background: #15141a; color: var(--card); border-color: #15141a; transform: scale(1.08); }
+    .info-btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+    /* TO BE REVEALED banner */
+    .reveal {
+      margin-top: 14px; border-radius: 14px;
+      padding: clamp(22px, 3vw, 38px) clamp(20px, 3vw, 34px);
+      background: linear-gradient(135deg, rgba(255,122,51,.10), rgba(30,207,154,.10));
+      border: 1px solid rgba(255,242,234,.14);
+      display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;
+    }
+    .reveal__label { font-family: "DM Mono", monospace; font-size: 12px; letter-spacing: .24em;
+      text-transform: uppercase; color: rgba(255,242,234,.6); }
+    .reveal__name {
+      font-family: "Archivo Black", sans-serif; font-size: clamp(30px, 5vw, 60px);
+      letter-spacing: -.01em; color: transparent;
+      -webkit-text-stroke: 1.6px var(--pink);
+      filter: drop-shadow(0 0 14px rgba(30,207,154,.55));
+    }
+
+    /* ───────────────────────────────────────────────────────────────
+       SECTION 3 — TEAR-OFF TICKET (claim form)
+       Email + phone fields on the ticket body; drag the stub to tear it.
+       A valid claim reveals "GOT IT, CHECK YOUR INBOX".
+       Inspiration:
+         Ticket notch via radial mask : https://css-tricks.com/the-complete-guide-to-fancy-borders/
+         Pointer-drag basics          : https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events
+         Inline form validation       : https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation
+         Browse ticket UIs            : https://codepen.io/search/pens?q=ticket%20tear
+       ─────────────────────────────────────────────────────────────── */
+    .tickets {
+      position: relative; z-index: 1; background: var(--bg);
+      padding: clamp(20px, 4vw, 40px) clamp(24px, 5vw, 80px) clamp(80px, 11vw, 140px);
+    }
+    .tickets__head { margin-bottom: clamp(28px, 4vw, 48px); }
+    .tickets__title {
+      margin: 0; font-family: "Archivo Black", sans-serif;
+      font-size: clamp(40px, 7vw, 84px); letter-spacing: -.03em; line-height: .9; color: var(--white);
+    }
+    .tickets__title em { font-style: normal; color: transparent; -webkit-text-stroke: 2px var(--pink); }
+    .tickets__meta {
+      margin: 16px 0 0; font-family: "DM Mono", monospace; font-size: clamp(11px, 1.2vw, 13px);
+      letter-spacing: .2em; text-transform: uppercase; color: rgba(255,242,234,.55);
+    }
+
+    .ticket {
+      --tear: 0;
+      position: relative; display: flex; max-width: 860px;
+      filter: drop-shadow(0 24px 60px rgba(0,0,0,.5));
+    }
+    /* main body */
+    .ticket__main {
+      position: relative; flex: 1; border-radius: 18px 0 0 18px;
+      background:
+        radial-gradient(120% 140% at 0% 0%, rgba(255,122,51,.10), transparent 55%),
+        radial-gradient(120% 140% at 100% 100%, rgba(30,207,154,.10), transparent 55%),
+        #1d1019;
+      border: 1px solid rgba(255,122,51,.35); border-right: none;
+      box-shadow: inset 0 0 40px rgba(255,122,51,.06);
+      padding: clamp(24px, 3vw, 38px); overflow: hidden;
+    }
+    .ticket__tag {
+      font-family: "DM Mono", monospace; font-size: 11px; letter-spacing: .32em;
+      text-transform: uppercase; color: var(--cyan); text-shadow: 0 0 10px rgba(255,122,51,.6);
+    }
+    .ticket__name {
+      margin: 14px 0 4px; font-family: "Archivo Black", sans-serif; line-height: .9;
+      font-size: clamp(38px, 5vw, 62px); letter-spacing: -.02em;
+      color: transparent; -webkit-text-stroke: 1.5px rgba(255,242,234,.92);
+      filter: drop-shadow(0 0 10px rgba(255,122,51,.4));
+    }
+    .ticket__name span { -webkit-text-stroke: 1.5px var(--pink); filter: drop-shadow(0 0 10px rgba(30,207,154,.5)); }
+    .ticket__info {
+      font-family: "DM Mono", monospace; font-size: 12px; letter-spacing: .12em;
+      text-transform: uppercase; color: rgba(255,242,234,.62); margin-bottom: 22px;
+    }
+    .ticket__fields { display: flex; flex-direction: column; gap: 14px; max-width: 440px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field label {
+      font-family: "DM Mono", monospace; font-size: 10px; letter-spacing: .24em;
+      text-transform: uppercase; color: rgba(255,242,234,.55);
+    }
+    .field input {
+      background: rgba(255,255,255,.04); border: 1px solid rgba(255,242,234,.18);
+      color: var(--white); border-radius: 9px; padding: 13px 15px;
+      font-family: "Space Grotesk", sans-serif; font-size: 15px; letter-spacing: .01em;
+      transition: border-color .2s, box-shadow .2s, background .2s;
+    }
+    .field input::placeholder { color: rgba(255,242,234,.32); }
+    .field input:focus {
+      outline: none; border-color: var(--cyan); background: rgba(255,122,51,.05);
+      box-shadow: 0 0 0 3px rgba(255,122,51,.14), 0 0 20px rgba(255,122,51,.25);
+    }
+    .ticket__price {
+      margin-top: 22px; display: flex; align-items: baseline; gap: 12px;
+      font-family: "DM Mono", monospace; font-size: 11px; letter-spacing: .2em;
+      text-transform: uppercase; color: rgba(255,242,234,.5);
+    }
+    .ticket__price b { font-family: "Archivo Black", sans-serif; font-size: 26px; letter-spacing: 0;
+      color: var(--white); }
+
+    .ticket__err {
+      min-height: 16px; margin-top: 14px; font-family: "DM Mono", monospace;
+      font-size: 12px; letter-spacing: .06em; color: var(--pink); opacity: 0; transition: opacity .2s;
+    }
+    .ticket__err.show { opacity: 1; }
+    .ticket.shake .ticket__main { animation: ticketShake .4s ease; }
+    @keyframes ticketShake { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-7px)} 40%{transform:translateX(6px)} 60%{transform:translateX(-4px)} 80%{transform:translateX(3px)} }
+
+    /* perforation + notches */
+    .ticket__perf {
+      position: relative; width: 0; flex: none; align-self: stretch;
+      border-left: 2px dashed rgba(255,242,234,.35);
+      z-index: 4;
+    }
+    .ticket__perf::before, .ticket__perf::after {
+      content: ""; position: absolute; left: -12px; width: 22px; height: 22px;
+      border-radius: 50%; background: var(--bg);
+      border: 1px solid rgba(255,122,51,.3);
+    }
+    .ticket__perf::before { top: -11px; }
+    .ticket__perf::after { bottom: -11px; }
+
+    /* draggable stub */
+    .ticket__stub {
+      position: relative; flex: none; width: clamp(140px, 18vw, 180px);
+      border-radius: 0 18px 18px 0; cursor: grab; touch-action: none;
+      background: linear-gradient(150deg, rgba(255,122,51,.9), rgba(30,207,154,.9));
+      color: #180b14; display: grid; place-items: center;
+      transform: translateX(calc(var(--tear) * 18px)) rotate(calc(var(--tear) * 4deg));
+      transform-origin: left center; user-select: none;
+      box-shadow: inset 0 0 30px rgba(255,255,255,.25);
+    }
+    .ticket__stub:active { cursor: grabbing; }
+    .ticket.dragging .ticket__stub { transition: none; }
+    .ticket:not(.dragging) .ticket__stub { transition: transform .4s cubic-bezier(.2,1.4,.4,1), opacity .4s; }
+    .stub-default {
+      display: flex; flex-direction: column; align-items: center; gap: 16px;
+      color: #180b14;
+    }
+    .stub-default .arrow { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 68px); line-height: 1; }
+    .stub-label { font-family: "Archivo Black", sans-serif; font-size: clamp(14px, 1.6vw, 18px); letter-spacing: .03em; text-transform: uppercase; }
+    .stub-done {
+      display: none; flex-direction: column; align-items: center; gap: 8px;
+      text-align: center; padding: 14px; color: #04231a;
+    }
+    .stub-done .done-tick {
+      width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+      border: 2px solid #04231a; font-size: 22px; margin-bottom: 2px;
+    }
+    .stub-done .done-line1 {
+      font-family: "Archivo Black", sans-serif; font-size: clamp(18px, 2vw, 24px);
+      letter-spacing: -.01em; line-height: 1; text-transform: uppercase;
+    }
+    .stub-done .done-line2 {
+      font-family: "DM Mono", monospace; font-size: 11px; letter-spacing: .16em;
+      line-height: 1.45; text-transform: uppercase;
+    }
+
+    /* claimed state — the stub turns green, shows a tick, and tears completely off (poster-6 style) */
+    .ticket.claimed .ticket__stub {
+      background: linear-gradient(150deg, #2af0a8, #10ad6b);
+      cursor: default;
+      transform: translateX(34px) rotate(2.5deg);
+      box-shadow: inset 0 0 30px rgba(255,255,255,.25), 0 16px 44px rgba(0,0,0,.5), 0 0 34px rgba(25,200,125,.4);
+    }
+    .ticket.claimed .stub-default { display: none; }
+    .ticket.claimed .stub-done { display: flex; }
+
+    @media (max-width: 640px) {
+      .ticket__stub { width: 110px; }
+      .stub-label { font-size: 13px; }
+      .stub-default .arrow { font-size: 40px; }
+    }
+
+    /* ───────────────────────────────────────────────────────────────
+       SECTION 4 — SPONSOR MARQUEE
+       Logos scroll right→left in an infinite loop; hover or tap pauses it.
+       (Wordmarks are styled placeholders — swap for real sponsor logos.)
+       Inspiration:
+         Pure-CSS infinite marquee : https://css-tricks.com/a-css-only-marquee/
+         Seamless loop (duplicate)  : https://codepen.io/search/pens?q=infinite%20logo%20marquee
+         Edge fade via mask         : https://developer.mozilla.org/en-US/docs/Web/CSS/mask-image
+       ─────────────────────────────────────────────────────────────── */
+    .sponsors {
+      position: relative; z-index: 1; background: var(--bg);
+      padding: clamp(48px, 7vw, 92px) 0; border-top: 1px solid rgba(255,242,234,.08);
+    }
+    .sponsors__label {
+      text-align: center; margin: 0 0 clamp(30px, 4vw, 50px);
+      font-family: "DM Mono", monospace; font-size: clamp(11px, 1.2vw, 13px);
+      letter-spacing: .32em; text-transform: uppercase; color: rgba(255,242,234,.5);
+    }
+    .marquee {
+      position: relative; overflow: hidden; cursor: pointer;
+      -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+              mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    }
+    .marquee__track {
+      display: flex; width: max-content; align-items: center;
+      gap: clamp(48px, 6vw, 104px);
+      animation: marqueeRTL 40s linear infinite;
+    }
+    .marquee:hover .marquee__track,
+    .marquee.paused .marquee__track { animation-play-state: paused; }
+    @keyframes marqueeRTL { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    .sponsor {
+      white-space: nowrap; color: rgba(255,242,234,.6);
+      font-size: clamp(26px, 3.2vw, 42px); line-height: 1; letter-spacing: .01em;
+      transition: color .25s, filter .25s; user-select: none;
+    }
+    .marquee:hover .sponsor, .marquee.paused .sponsor { color: rgba(255,242,234,.45); }
+    .sponsor:hover { color: #fff !important; filter: drop-shadow(0 0 12px rgba(255,122,51,.55)); }
+    .sponsor--archivo { font-family: "Archivo Black", sans-serif; letter-spacing: -.01em; }
+    .sponsor--oswald  { font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase; }
+    .sponsor--mono    { font-family: "DM Mono", monospace; letter-spacing: .12em; }
+    .sponsor--grotesk { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-style: italic; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee__track { animation: none; flex-wrap: wrap; justify-content: center; row-gap: 28px; width: auto; }
+    }
+
+    /* ───────────────────────────────────────────────────────────────
+       SECTION 5 — FAQ (accordion) + venue map
+       Single-open accordion; the venue question reveals an embedded map.
+       NOTE: this uses the keyless Google Maps embed (?q=…&output=embed).
+       For the official Maps Embed API (more control) add a key — see
+       https://developers.google.com/maps/documentation/embed/get-started
+       Inspiration:
+         Grid-rows height transition : https://css-tricks.com/css-grid-can-do-auto-height-transitions/
+         Disclosure / accordion a11y : https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/
+         Dark-mode map filter trick  : https://codepen.io/search/pens?q=dark%20google%20map%20filter
+       ─────────────────────────────────────────────────────────────── */
+    .faq {
+      position: relative; z-index: 1; background: var(--bg);
+      padding: clamp(64px, 10vw, 130px) clamp(24px, 5vw, 80px) clamp(80px, 11vw, 140px);
+    }
+    .faq__head { max-width: 900px; margin: 0 auto clamp(20px, 3vw, 36px); }
+    .faq__title {
+      margin: 0; font-family: "Archivo Black", sans-serif;
+      font-size: clamp(40px, 7vw, 84px); letter-spacing: -.03em; line-height: .9; color: var(--white);
+    }
+    .faq__title em { font-style: normal; color: transparent; -webkit-text-stroke: 2px var(--cyan); }
+    .faq__meta { margin: 16px 0 0; font-family: "DM Mono", monospace; font-size: clamp(11px, 1.2vw, 13px);
+      letter-spacing: .2em; text-transform: uppercase; color: rgba(255,242,234,.55); }
+
+    .faq__list { max-width: 900px; margin: 0 auto; }
+    .faq__item { border-top: 1px solid rgba(255,242,234,.12); }
+    .faq__item:last-child { border-bottom: 1px solid rgba(255,242,234,.12); }
+    .faq__q {
+      width: 100%; background: none; border: 0; cursor: pointer; text-align: left;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+      padding: clamp(20px, 2.6vw, 30px) 4px; color: var(--white);
+    }
+    .faq__qtext {
+      font-family: "Oswald", sans-serif; font-weight: 500; font-size: clamp(19px, 2.4vw, 30px);
+      text-transform: uppercase; letter-spacing: .01em; line-height: 1.1;
+      transition: color .25s, text-shadow .25s;
+    }
+    .faq__qen { display: block; font-family: "DM Mono", monospace; font-size: 12px;
+      letter-spacing: .16em; text-transform: uppercase; color: rgba(255,242,234,.42); margin-top: 7px; }
+    .faq__icon {
+      flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+      border: 1.5px solid rgba(255,242,234,.3); font-size: 20px; color: var(--white);
+      transition: transform .35s, background .25s, color .25s, border-color .25s, box-shadow .25s;
+    }
+    .faq__item.open .faq__icon {
+      transform: rotate(45deg); background: var(--cyan); color: #180b14; border-color: var(--cyan);
+      box-shadow: 0 0 18px rgba(255,122,51,.5);
+    }
+    .faq__item.open .faq__qtext { color: var(--cyan); text-shadow: 0 0 12px rgba(255,122,51,.4); }
+
+    .faq__answer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .38s ease; }
+    .faq__item.open .faq__answer { grid-template-rows: 1fr; }
+    .faq__answer-inner { overflow: hidden; }
+    .faq__body {
+      padding: 0 4px clamp(22px, 3vw, 34px); max-width: 660px;
+      font-family: "Space Grotesk", sans-serif; font-size: clamp(14px, 1.5vw, 16px);
+      line-height: 1.62; color: rgba(255,242,234,.75);
+    }
+    .faq__body b { color: var(--white); }
+    .faq__venue {
+      font-family: "DM Mono", monospace; font-size: 12px; letter-spacing: .1em;
+      text-transform: uppercase; color: rgba(255,242,234,.62); line-height: 1.9; margin: 0 0 4px;
+    }
+    .faq__map {
+      width: 100%; height: 300px; border: 0; border-radius: 12px; margin-top: 16px;
+      filter: invert(.9) hue-rotate(180deg) saturate(.75) brightness(.95) contrast(1.05);
+    }
+
+    /* ── MODAL ── */
+    .modal {
+      position: fixed; inset: 0; z-index: 60;
+      display: flex; align-items: center; justify-content: center; padding: 24px;
+      opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility .3s ease;
+    }
+    .modal.open { opacity: 1; visibility: visible; }
+    .modal__backdrop { position: absolute; inset: 0; background: rgba(2,3,8,.82);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+    .modal__panel {
+      position: relative; z-index: 1; width: min(880px, 100%); max-height: 88vh; overflow: hidden;
+      display: grid; grid-template-columns: 330px 1fr;
+      background: #1d1019; border: 1px solid rgba(255,242,234,.12); border-radius: 18px;
+      box-shadow: 0 30px 90px rgba(0,0,0,.6);
+      transform: translateY(16px) scale(.98); transition: transform .35s cubic-bezier(.2,.9,.3,1);
+    }
+    .modal.open .modal__panel { transform: none; }
+    .modal__img { position: relative; background: #180b14; min-height: 360px; }
+    .modal__img image-slot { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .modal__img::after { /* gradient edge between image + body */
+      content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 2px;
+      background: linear-gradient(180deg, var(--cyan), var(--pink)); opacity: .5; }
+    .modal__body { padding: clamp(26px, 3vw, 42px); display: flex; flex-direction: column; }
+    .modal__role { font-family: "DM Mono", monospace; font-size: 11px; letter-spacing: .28em;
+      text-transform: uppercase; color: var(--cyan); margin-bottom: 14px; }
+    .modal__name { font-family: "Archivo Black", sans-serif; font-size: clamp(34px, 4.5vw, 58px);
+      line-height: .92; letter-spacing: -.02em; color: var(--white); margin: 0; }
+    .modal__tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 22px; }
+    .modal__tag { font-family: "DM Mono", monospace; font-size: 11px; letter-spacing: .12em;
+      text-transform: uppercase; color: rgba(255,242,234,.8);
+      border: 1px solid rgba(255,242,234,.22); border-radius: 999px; padding: 6px 14px; }
+    .modal__bio { font-family: "Space Grotesk", sans-serif; font-size: clamp(14px, 1.5vw, 16px);
+      line-height: 1.62; color: rgba(255,242,234,.82); margin: 0 0 14px; }
+    .modal__bio--no { color: rgba(255,242,234,.5); font-size: 13px; font-style: italic; }
+    .modal__close {
+      position: absolute; top: 14px; right: 14px; z-index: 3;
+      width: 38px; height: 38px; border-radius: 50%; cursor: pointer;
+      background: rgba(11,13,20,.7); border: 1px solid rgba(255,242,234,.2); color: var(--white);
+      font-size: 18px; display: grid; place-items: center; transition: background .2s, transform .2s;
+    }
+    .modal__close:hover { background: var(--pink); transform: rotate(90deg); }
+
+    @media (max-width: 760px) {
+      .grid--support { grid-template-columns: repeat(2, 1fr); }
+      .modal__panel { grid-template-columns: 1fr; max-height: 92vh; overflow-y: auto; }
+      .modal__img { min-height: 240px; }
+    }
+  </style>
+</head>
+<body>
+  
+
+  <!-- ════════════════ SECTION 1 · NEON HERO ════════════════ -->
+  <section class="hero" data-screen-label="Hero">
+    <div class="hero__bg">
+      <img src="assets/images/festival-crowd.png" alt="Festival crowd from the stage">
+    </div>
+    <div class="hero__scrim"></div>
+    <div class="hero__scan"></div>
+
+    <div class="hero__inner">
+      <p class="hero__eyebrow">Noroff Presents</p>
+      <h1 class="neon neon--stoy">STØY</h1>
+      <div class="neon neon--26"><span class="slash">/</span>26</div>
+    </div>
+
+    <p class="hero__sub">Én natt · One night — Sentrum Scene, Oslo — 17.10.2026</p>
+
+    <div class="hero__cue">
+      <span>Scroll</span>
+      <span aria-hidden="true">↓</span>
+    </div>
+  </section>
+
+  <!-- ════════════════ SECTION 2 · LINEUP GRID ════════════════ -->
+  <section class="lineup" data-screen-label="Lineup">
+    <div class="lineup__head">
+      <h2 class="lineup__title">Line<em>up</em></h2>
+      <p class="lineup__meta">11 acts · 3 stages · 1 night — tap ⓘ for bio</p>
+    </div>
+
+    <!-- Headliners -->
+    <div class="grid grid--head">
+      <article class="card card--head" data-artist="AURORA">
+        <div class="card__row">
+          <h3 class="card__name">Aurora</h3>
+          <button class="info-btn" data-artist="AURORA" aria-label="More about Aurora">i</button>
+        </div>
+        <p class="card__sub">Bergen · Art-pop</p>
+      </article>
+      <article class="card card--head" data-artist="KYGO">
+        <div class="card__row">
+          <h3 class="card__name">Kygo</h3>
+          <button class="info-btn" data-artist="KYGO" aria-label="More about Kygo">i</button>
+        </div>
+        <p class="card__sub">Bergen · Tropical house</p>
+      </article>
+    </div>
+
+    <!-- Supporting acts -->
+    <div class="grid grid--support">
+      <article class="card card--support" data-artist="SIGRID">
+        <div class="card__row"><h3 class="card__name">Sigrid</h3>
+          <button class="info-btn" data-artist="SIGRID" aria-label="More about Sigrid">i</button></div>
+        <p class="card__sub">Ålesund · Pop</p>
+      </article>
+      <article class="card card--support" data-artist="KARPE">
+        <div class="card__row"><h3 class="card__name">Karpe</h3>
+          <button class="info-btn" data-artist="KARPE" aria-label="More about Karpe">i</button></div>
+        <p class="card__sub">Oslo · Hip-hop</p>
+      </article>
+      <article class="card card--support" data-artist="GIRL IN RED">
+        <div class="card__row"><h3 class="card__name">girl in red</h3>
+          <button class="info-btn" data-artist="GIRL IN RED" aria-label="More about girl in red">i</button></div>
+        <p class="card__sub">Horten · Indie-pop</p>
+      </article>
+      <article class="card card--support" data-artist="CEZINANDO">
+        <div class="card__row"><h3 class="card__name">Cezinando</h3>
+          <button class="info-btn" data-artist="CEZINANDO" aria-label="More about Cezinando">i</button></div>
+        <p class="card__sub">Oslo · Rap</p>
+      </article>
+      <article class="card card--support" data-artist="ASTRID S">
+        <div class="card__row"><h3 class="card__name">Astrid S</h3>
+          <button class="info-btn" data-artist="ASTRID S" aria-label="More about Astrid S">i</button></div>
+        <p class="card__sub">Berkåk · Pop</p>
+      </article>
+      <article class="card card--support" data-artist="HKEEM">
+        <div class="card__row"><h3 class="card__name">Hkeem</h3>
+          <button class="info-btn" data-artist="HKEEM" aria-label="More about Hkeem">i</button></div>
+        <p class="card__sub">Lørenskog · Rap</p>
+      </article>
+      <article class="card card--support" data-artist="ARIF">
+        <div class="card__row"><h3 class="card__name">Arif</h3>
+          <button class="info-btn" data-artist="ARIF" aria-label="More about Arif">i</button></div>
+        <p class="card__sub">Oslo · R&amp;B / Rap</p>
+      </article>
+      <article class="card card--support" data-artist="UNGE FERRARI">
+        <div class="card__row"><h3 class="card__name">Unge Ferrari</h3>
+          <button class="info-btn" data-artist="UNGE FERRARI" aria-label="More about Unge Ferrari">i</button></div>
+        <p class="card__sub">Oslo · Hip-hop</p>
+      </article>
+    </div>
+
+    <!-- Headliner reveal -->
+    <div class="reveal">
+      <span class="reveal__label">11 · Headliner</span>
+      <span class="reveal__name">TO BE REVEALED</span>
+      <span class="reveal__label">Announced 01.09</span>
+    </div>
+  </section>
+
+  <!-- ════════════════ SECTION 3 · TICKET ════════════════ -->
+  <section class="tickets" data-screen-label="Tickets">
+    <div class="tickets__head">
+      <h2 class="tickets__title">Sikre <em>plassen</em></h2>
+      <p class="tickets__meta">Fyll inn · dra stubben for å sikre / Fill in · drag the stub to claim</p>
+    </div>
+
+    <div class="ticket" id="ticket">
+      <div class="ticket__main">
+        <div class="ticket__tag">Admit one · Én natt · 17.10.2026</div>
+        <div class="ticket__name">STØY<span>/26</span></div>
+        <div class="ticket__info">Sentrum Scene, Oslo — Doors 18:00 — 16+</div>
+
+        <div class="ticket__fields">
+          <div class="field">
+            <label for="tk-email">E-post / Email</label>
+            <input id="tk-email" type="email" inputmode="email" autocomplete="email" placeholder="navn@epost.no">
+          </div>
+          <div class="field">
+            <label for="tk-phone">Mobilnummer / Phone</label>
+            <input id="tk-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+47 000 00 000">
+          </div>
+        </div>
+
+        <div class="ticket__price"><span>Fra / From</span><b>690 NOK</b><span>· Early bird til 31.08</span></div>
+        <div class="ticket__err" id="tk-err"></div>
+      </div>
+
+      <div class="ticket__perf"></div>
+
+      <div class="ticket__stub" id="tk-stub">
+        <div class="stub-default">
+          <span class="arrow">→</span>
+          <span class="stub-label">Drag to claim</span>
+        </div>
+        <div class="stub-done">
+          <div class="done-tick">✓</div>
+          <div class="done-line1">Got it</div>
+          <div class="done-line2">Check your<br>inbox</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ SECTION 4 · SPONSORS ════════════════ -->
+  <section class="sponsors" data-screen-label="Sponsors">
+    <p class="sponsors__label">Presentert sammen med · Presented with</p>
+    <div class="marquee" id="marquee" aria-label="Festival partners (hover or tap to pause)">
+      <div class="marquee__track" id="marqueeTrack"></div>
+    </div>
+  </section>
+
+  <!-- ════════════════ SECTION 5 · FAQ ════════════════ -->
+  <section class="faq" data-screen-label="FAQ">
+    <div class="faq__head">
+      <h2 class="faq__title">Spørs<em>mål</em></h2>
+      <p class="faq__meta">Ofte stilte spørsmål · Frequently asked</p>
+    </div>
+
+    <div class="faq__list">
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span class="faq__qtext">Hvor gammel må jeg være?<span class="faq__qen">What's the age limit?</span></span>
+          <span class="faq__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq__answer"><div class="faq__answer-inner"><div class="faq__body">
+          <b>16 år.</b> Aldersgrensen er 16+ og gyldig legitimasjon kreves i døra — ta med pass, førerkort eller nasjonalt ID-kort.
+          <br>Ages 16 and up; bring valid photo ID.
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span class="faq__qtext">Når åpner dørene?<span class="faq__qen">When do doors open?</span></span>
+          <span class="faq__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq__answer"><div class="faq__answer-inner"><div class="faq__body">
+          Dørene åpner <b>18:00</b>. Første artist 19:00, siste innslipp 23:00, og natten varer til <b>02:30</b>.
+          <br>Doors 18:00 · last entry 23:00 · close 02:30.
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span class="faq__qtext">Hvor er det?<span class="faq__qen">Where is it?</span></span>
+          <span class="faq__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq__answer"><div class="faq__answer-inner"><div class="faq__body">
+          <p class="faq__venue">Sentrum Scene<br>Arbeidergata 2, 0159 Oslo</p>
+          5 min fra Oslo S og Nationaltheatret · T-bane til Stortinget. Sykkelparkering i Arbeidergata.
+          <br>5 min from Oslo Central · Metro to Stortinget.
+          <iframe class="faq__map" loading="lazy" title="Sentrum Scene on the map" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Sentrum%20Scene,%20Arbeidergata%202,%20Oslo&amp;z=15&amp;output=embed"></iframe>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span class="faq__qtext">Kan jeg gå ut og inn igjen?<span class="faq__qen">Is there re-entry?</span></span>
+          <span class="faq__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq__answer"><div class="faq__answer-inner"><div class="faq__body">
+          Ja — re-entry er tillatt fram til <b>22:00</b> med håndstempel. Etter det er det ingen ny adgang.
+          <br>Re-entry until 22:00 with a hand stamp.
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span class="faq__qtext">Når slippes hovednavnet?<span class="faq__qen">When is the headliner revealed?</span></span>
+          <span class="faq__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq__answer"><div class="faq__answer-inner"><div class="faq__body">
+          Det siste navnet på plakaten avsløres <b>01.09.2026</b>. Følg <b>@stoyfestival</b> for slippet — billettkjøpere får beskjed først på e-post.
+          <br>The final name drops 01.09.2026.
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span class="faq__qtext">Får jeg pengene tilbake?<span class="faq__qen">Can I get a refund?</span></span>
+          <span class="faq__icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq__answer"><div class="faq__answer-inner"><div class="faq__body">
+          Billetter refunderes ikke, men kan <b>overføres</b> til en venn via billettappen helt fram til dørene åpner.
+          <br>Tickets are non-refundable but transferable.
+        </div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Artist modal (one panel, content swapped on open) ── -->
+  <div class="modal" id="artistModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+    <div class="modal__backdrop" data-close=""></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-close="" aria-label="Close">✕</button>
+      <div class="modal__img">
+        <image-slot id="artist-photo" fit="cover" placeholder="Drop artist photo"></image-slot>
+      </div>
+      <div class="modal__body">
+        <p class="modal__role" id="modalRole">Headline</p>
+        <h3 class="modal__name" id="modalName">Aurora</h3>
+        <div class="modal__tags" id="modalTags"></div>
+        <p class="modal__bio" id="modalBio"></p>
+        <p class="modal__bio modal__bio--no" id="modalBioNo"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/vendor.js"></script>
+  <script>
+    // Artist data — short, original bios (EN + a NO one-liner).
+    const ARTISTS = {
+      'AURORA':      { role: 'Headline · Hovedscene', tags: ['Bergen', 'Art-pop', '23:15'],
+        bio: 'Bergen-born art-pop singer known for ethereal, otherworldly vocals and theatrical, deeply physical live shows that have made her a festival favourite across Europe.',
+        no: 'Eventyrlig art-pop fra Bergen — én av Norges mest særegne stemmer.' },
+      'KYGO':        { role: 'Headline · Klubben', tags: ['Bergen', 'Tropical house', '00:15'],
+        bio: 'The Bergen producer who helped define tropical house and turned melodic dance music into a global stadium phenomenon. Expect a euphoric, sunrise-to-sunset closing set.',
+        no: 'Mannen bak tropical house — global klubbeksport fra Bergen.' },
+      'SIGRID':      { role: 'Taket', tags: ['Ålesund', 'Pop', '19:00'],
+        bio: 'Ålesund pop force with anthemic hooks and a raw, unfussy stage presence. Broke through internationally while still a teenager and has been writing arena-sized choruses ever since.',
+        no: 'Pop med rå energi og refrenger laget for allsang.' },
+      'KARPE':       { role: 'Klubben', tags: ['Oslo', 'Hip-hop', '22:45'],
+        bio: 'Oslo hip-hop duo famous for ambitious, genre-spanning records and record-breaking, sold-out productions — including a historic ten-night run at Oslo Spektrum.',
+        no: 'Norsk hiphop på sitt mest ambisiøse — utsolgt gang på gang.' },
+      'GIRL IN RED':  { role: 'Taket', tags: ['Horten', 'Indie-pop', '20:45'],
+        bio: 'The recording project of Marie Ulven, whose intimate bedroom-pop became a global queer anthem and a streaming phenomenon long before the festival main stages came calling.',
+        no: 'Soveroms-pop fra Horten som ble en verdensomspennende bevegelse.' },
+      'CEZINANDO':   { role: 'Hovedscene', tags: ['Oslo', 'Rap', '21:45'],
+        bio: 'Oslo rapper and songwriter blending introspective, literary lyricism with restless, genre-bending production. One of the most acclaimed voices in modern Norwegian rap.',
+        no: 'Introspektiv, sjangeroverskridende rap fra Oslo.' },
+      'ASTRID S':    { role: 'Hovedscene', tags: ['Berkåk', 'Pop', '20:30'],
+        bio: 'Pop songwriter from tiny Berkåk who broke through young and built a devoted international audience on crisp, emotional pop and a magnetic live energy.',
+        no: 'Skarp, følelsesladd pop fra lille Berkåk til hele verden.' },
+      'HKEEM':       { role: 'Hovedscene', tags: ['Lørenskog', 'Rap', '19:30'],
+        bio: 'Lørenskog rapper whose breakout singles and high-energy, crowd-igniting delivery made him one of the defining sounds of a new Norwegian rap generation.',
+        no: 'Eksplosiv rap som tenner publikum fra første takt.' },
+      'ARIF':        { role: 'Klubben', tags: ['Oslo', 'R&B / Rap', '20:00'],
+        bio: 'Oslo artist working in melodic, melancholic R&B and rap — a storyteller whose moody, atmospheric sound has quietly shaped the city\u2019s scene for over a decade.',
+        no: 'Melodisk, melankolsk R&B og rap fra Oslo.' },
+      'UNGE FERRARI': { role: 'Klubben', tags: ['Oslo', 'Hip-hop', '21:15'],
+        bio: 'Oslo hip-hop artist known for sun-soaked, melodic anthems that have become fixtures of the Norwegian summer — equal parts party and heart.',
+        no: 'Solfylte, melodiske sommeranthems fra Oslo.' },
+    };
+
+    const modal = document.getElementById('artistModal');
+    const slot = document.getElementById('artist-photo');
+    const elRole = document.getElementById('modalRole');
+    const elName = document.getElementById('modalName');
+    const elTags = document.getElementById('modalTags');
+    const elBio = document.getElementById('modalBio');
+    const elBioNo = document.getElementById('modalBioNo');
+    let lastFocus = null;
+
+    function slug(s){ return 'artist-' + s.toLowerCase().replace(/[^a-z0-9]+/g,'-'); }
+
+    function openArtist(key) {
+      const a = ARTISTS[key];
+      if (!a) return;
+      lastFocus = document.activeElement;
+      elRole.textContent = a.role;
+      elName.textContent = key === 'GIRL IN RED' ? 'girl in red' : key.charAt(0) + key.slice(1).toLowerCase();
+      elTags.innerHTML = a.tags.map(t => '<span class="modal__tag">' + t + '</span>').join('');
+      elBio.textContent = a.bio;
+      elBioNo.textContent = a.no;
+      // swap the persistent image-slot to this artist's own id + prompt
+      slot.setAttribute('id', slug(key));
+      slot.setAttribute('placeholder', 'Drop ' + elName.textContent + ' photo');
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const close = modal.querySelector('.modal__close');
+      if (close) close.focus();
+    }
+    function closeModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    document.querySelectorAll('.info-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => { e.stopPropagation(); openArtist(btn.dataset.artist); });
+    });
+    modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeModal));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+    // ── Section 3: tear-off ticket ──
+    const ticket = document.getElementById('ticket');
+    const stub = document.getElementById('tk-stub');
+    const emailEl = document.getElementById('tk-email');
+    const phoneEl = document.getElementById('tk-phone');
+    const errEl = document.getElementById('tk-err');
+    let tk = null;
+
+    function setTear(p) { ticket.style.setProperty('--tear', p); }
+    function showErr(msg) {
+      errEl.textContent = msg; errEl.classList.add('show');
+      ticket.classList.remove('shake'); void ticket.offsetWidth; ticket.classList.add('shake');
+    }
+    function clearErr() { errEl.classList.remove('show'); }
+
+    function tryClaim() {
+      const email = emailEl.value.trim();
+      const phone = phoneEl.value.replace(/[^\d+]/g, '');
+      const okEmail = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email);
+      if (!okEmail) { showErr('Skriv inn en gyldig e-post / Enter a valid email'); emailEl.focus(); return; }
+      if (phone.length < 7) { showErr('Legg inn mobilnummer / Add a phone number'); phoneEl.focus(); return; }
+      clearErr();
+      ticket.classList.add('claimed');
+    }
+
+    stub.addEventListener('pointerdown', (e) => {
+      if (ticket.classList.contains('claimed')) return;
+      e.preventDefault(); stub.setPointerCapture(e.pointerId);
+      tk = { id: e.pointerId, startX: e.clientX, prog: 0 };
+      ticket.classList.add('dragging'); clearErr();
+    });
+    stub.addEventListener('pointermove', (e) => {
+      if (!tk || e.pointerId !== tk.id) return;
+      const dx = Math.max(0, e.clientX - tk.startX);
+      tk.prog = Math.min(1, dx / 130);
+      setTear(tk.prog);
+    });
+    function endDrag(e) {
+      if (!tk || e.pointerId !== tk.id) return;
+      ticket.classList.remove('dragging');
+      const prog = tk.prog; tk = null;
+      setTear(0);                 // always spring back; claimed state hides the stub via class
+      if (prog > 0.6) tryClaim();
+    }
+    stub.addEventListener('pointerup', endDrag);
+    stub.addEventListener('pointercancel', endDrag);
+    [emailEl, phoneEl].forEach(el => el.addEventListener('input', clearErr));
+
+    // ── Section 4: sponsor marquee ──
+    const SPONSORS = [
+      { name: 'NORDLYS',    cls: 'archivo' },
+      { name: 'brenn',      cls: 'grotesk' },
+      { name: 'FJORÅ',      cls: 'oswald' },
+      { name: 'POLARIS',    cls: 'mono' },
+      { name: 'Havna',      cls: 'grotesk' },
+      { name: 'STRØM FM',   cls: 'oswald' },
+      { name: 'KOLDT',      cls: 'archivo' },
+      { name: 'midnatt_06', cls: 'mono' },
+    ];
+    const track = document.getElementById('marqueeTrack');
+    const marquee = document.getElementById('marquee');
+    if (track) {
+      const one = SPONSORS.map(s => '<span class="sponsor sponsor--' + s.cls + '">' + s.name + '</span>').join('');
+      track.innerHTML = one + one; // duplicate for a seamless -50% loop
+      // tap to toggle pause (hover handles desktop via CSS)
+      marquee.addEventListener('click', () => marquee.classList.toggle('paused'));
+    }
+
+    // ── Section 5: FAQ accordion (single-open) ──
+    document.querySelectorAll('.faq__q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq__item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq__item.open').forEach(o => {
+          o.classList.remove('open');
+          o.querySelector('.faq__q').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+      });
+    });
+  </script>
+
+
+</body></html>
