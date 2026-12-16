@@ -61,15 +61,15 @@ You **don't** need to add any of this to your own files:
 - **Body.** Background colour, text colour and default font are set.
 - **Colour variables.** Use these instead of writing hex codes:
 
-| Variable       | Colour    | Note                          |
-|----------------|-----------|-------------------------------|
-| `var(--bg)`    | `#160a12` | Dark background               |
-| `var(--cyan)`  | `#ff7a33` | Actually **orange**           |
-| `var(--pink)`  | `#1ecf9a` | Actually **green**            |
-| `var(--white)` | `#fff2ea` | Warm white text               |
-| `var(--card)`  | `#ece7dd` | Light card background         |
+| Variable        | Colour    | Note                  |
+|-----------------|-----------|-----------------------|
+| `var(--bg)`     | `#160a12` | Dark background       |
+| `var(--orange)` | `#ff7a33` | Orange accent         |
+| `var(--green)`  | `#1ecf9a` | Green accent          |
+| `var(--white)`  | `#fff2ea` | Warm white text       |
+| `var(--card)`   | `#ece7dd` | Light card background |
 
-(The names come from the example, so we kept them as they are.)
+⚠️ In the example these are called `--cyan` (orange) and `--pink` (green). If you copy CSS from the example, replace them with `--orange` and `--green`.
 
 If you think something should be added to `base.css`, tell the group first, because it affects everyone's sections.
 
