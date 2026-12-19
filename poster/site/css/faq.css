@@ -1,0 +1,167 @@
+/* ───────────────────────────────────────────────────────────────
+       SECTION 5 — FAQ (accordion) + venue map
+       Single-open accordion; the venue question reveals an embedded map.
+       NOTE: this uses the keyless Google Maps embed (?q=…&output=embed).
+       For the official Maps Embed API (more control) add a key — see
+       https://developers.google.com/maps/documentation/embed/get-started
+       Inspiration:
+         Grid-rows height transition : https://css-tricks.com/css-grid-can-do-auto-height-transitions/
+         Disclosure / accordion a11y : https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/
+         Dark-mode map filter trick  : https://codepen.io/search/pens?q=dark%20google%20map%20filter
+       ─────────────────────────────────────────────────────────────── */
+.faq {
+  position: relative;
+  z-index: 1;
+  background: var(--bg);
+  padding: clamp(64px, 10vw, 130px) clamp(24px, 5vw, 80px)
+    clamp(80px, 11vw, 140px);
+}
+
+.faq__head {
+  max-width: 900px;
+  margin: 0 auto clamp(20px, 3vw, 36px);
+}
+
+.faq__title {
+  margin: 0;
+  font-family: "Archivo Black", sans-serif;
+  font-size: clamp(40px, 7vw, 84px);
+  letter-spacing: -0.03em;
+  line-height: 0.9;
+  color: var(--white);
+}
+
+.faq__title em {
+  font-style: normal;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--orange);
+}
+
+.faq__meta {
+  margin: 16px 0 0;
+  font-family: "DM Mono", monospace;
+  font-size: clamp(11px, 1.2vw, 13px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 242, 234, 0.55);
+}
+
+.faq__list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faq__item {
+  border-top: 1px solid rgba(255, 242, 234, 0.12);
+}
+
+.faq__item:last-child {
+  border-bottom: 1px solid rgba(255, 242, 234, 0.12);
+}
+
+.faq__q {
+  width: 100%;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: clamp(20px, 2.6vw, 30px) 4px;
+  color: var(--white);
+}
+
+.faq__qtext {
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  font-size: clamp(19px, 2.4vw, 30px);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  transition:
+    color 0.25s,
+    text-shadow 0.25s;
+}
+
+.faq__qen {
+  display: block;
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 242, 234, 0.42);
+  margin-top: 7px;
+}
+
+.faq__icon {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid rgba(255, 242, 234, 0.3);
+  font-size: 20px;
+  color: var(--white);
+  transition:
+    transform 0.35s,
+    background 0.25s,
+    color 0.25s,
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+
+.faq__item.open .faq__icon {
+  transform: rotate(45deg);
+  background: var(--orange);
+  color: #180b14;
+  border-color: var(--orange);
+  box-shadow: 0 0 18px rgba(255, 122, 51, 0.5);
+}
+.faq__item.open .faq__qtext {
+  color: var(--orange);
+  text-shadow: 0 0 12px rgba(255, 122, 51, 0.4);
+}
+
+.faq__answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.38s ease;
+}
+.faq__item.open .faq__answer {
+  grid-template-rows: 1fr;
+}
+.faq__answer-inner {
+  overflow: hidden;
+}
+.faq__body {
+  padding: 0 4px clamp(22px, 3vw, 34px);
+  max-width: 660px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(14px, 1.5vw, 16px);
+  line-height: 1.62;
+  color: rgba(255, 242, 234, 0.75);
+}
+.faq__body b {
+  color: var(--white);
+}
+.faq__venue {
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 242, 234, 0.62);
+  line-height: 1.9;
+  margin: 0 0 4px;
+}
+.faq__map {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 12px;
+  margin-top: 16px;
+  filter: invert(0.9) hue-rotate(180deg) saturate(0.75) brightness(0.95)
+    contrast(1.05);
+}
