@@ -10,7 +10,7 @@ A one-page, responsive poster site built by our group. Each of us builds one or 
 | 2 | Lineup   | `.lineup`   | `css/lineup.css`    | `js/lineup.js`    | Emeline |
 | 3 | Tickets  | `.tickets`  | `css/tickets.css`   | `js/tickets.js`   |         |
 | 4 | Sponsors | `.sponsors` | `css/sponsors.css`  | `js/sponsors.js`  | Frida   |
-| 5 | FAQ      | `.faq`      | `css/faq.css`       | `js/faq.js`       |         |
+| 5 | FAQ      | `.faq`      | `css/faq.css`       | `js/faq.js`       | Kristine|
 
 When you pick a section, add your name to the table above **and** to the comment above your section in `index.html`, like this:
 
