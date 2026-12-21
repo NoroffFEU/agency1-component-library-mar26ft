@@ -1,0 +1,154 @@
+/* ============================================
+   Section 4 – Sponsors (Frida)
+   ============================================ */
+
+.sponsors {
+    position: relative;
+    z-index: 1;
+    background: var(--bg);
+    padding: clamp(48px, 7vw, 92px) 0;
+    border-top: 1px solid rgba(255, 242, 234, 0.08);
+}
+
+.sponsors__label {
+    text-align: center;
+    margin: 0 0 clamp(30px, 4vw, 50px);
+    font-family: "DM Mono", monospace;
+    font-size: clamp(11px, 1.2vw, 13px);
+    font-weight: 400; 
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: rgba(255, 242, 234, 0.5);
+}
+
+.sponsors__marquee {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+
+.sponsors__track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    gap: clamp(48px, 6vw, 104px);
+    animation: sponsorsScroll 40s linear infinite;
+}
+
+.sponsors__marquee.paused .sponsors__track {
+    animation-play-state: paused;
+}
+
+@keyframes sponsorsScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.sponsors__item {
+    white-space: nowrap;
+    color: rgba(255, 242, 234, 0.6);
+    font-size: clamp(26px, 3.2vw, 42px);
+    line-height: 1;
+    letter-spacing: 0.01em;
+    transition: color 0.25s, filter 0.25s;
+    user-select: none;
+}
+
+.sponsors__marquee.paused .sponsors__item {
+    color: rgba(255, 242, 234, 0.45);
+}
+
+.sponsors__item--archivo {
+    font-family: "Archivo Black", sans-serif;
+    letter-spacing: -0.01em;
+}
+
+.sponsors__item--oswald {
+    font-family: "Oswald", sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.sponsors__item--mono {
+    font-family: "DM Mono", monospace;
+    letter-spacing: 0.12em;
+}
+
+.sponsors__item--grotesk {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+@media (hover: hover) {
+    .sponsors__marquee:hover .sponsors__track {
+        animation-play-state: paused;
+    }
+
+    .sponsors__marquee:hover .sponsors__item {
+        color: rgba(255, 242, 234, 0.45);
+    }
+
+    .sponsors__marquee .sponsors__item:hover {
+        color: #fff;
+        filter: drop-shadow(0 0 12px rgba(255, 122, 51, 0.55));
+    }
+}
+
+.sponsors__toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.sponsors__toggle:focus {
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    padding: 8px 16px;
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--white);
+    background: var(--bg);
+    border: 1px solid var(--orange);
+    outline: 2px solid var(--orange);
+    outline-offset: 2px;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .sponsors__marquee {
+        cursor: default;
+    }
+
+    .sponsors__track {
+        animation: none;
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 28px;
+        width: auto;
+    }
+
+    .sponsors__item[aria-hidden="true"] {
+        display: none;
+    }
+
+    .sponsors__toggle {
+        display: none;
+    }
+}
