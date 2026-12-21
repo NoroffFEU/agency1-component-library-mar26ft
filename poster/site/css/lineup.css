@@ -1,0 +1,185 @@
+.lineup-layout {
+  display: grid;
+  gap: 1rem;
+  padding: 2rem 1rem;
+  background: var(--bg);
+  --stripes: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 4px);
+  --glow: -9px -9px 32px rgba(255, 122, 51, 0.42), 9px 9px 32px rgba(30, 207, 154, 0.42), 0 0 20px var(--orange);
+}
+
+.lineup-title {
+  font-family: "Archivo Black", system-ui, sans-serif;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 2rem 0 0 0;
+  color: var(--card);
+  -webkit-text-stroke: 1px var(--green);
+  filter: drop-shadow(0 0 7px var(--green));
+}
+
+.lineup-info {
+  color: var(--card);
+  font-family: "DM Mono", system-ui, sans-serif;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  border: 1px solid var(--orange);
+  border-radius: 1rem;
+  padding: 0.5rem;
+  background-image: var(--stripes);
+}
+
+.lineup-info-title {
+  font-family: "Archivo Black", system-ui, sans-serif;
+  color: var(--orange);
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+.lineup-info p {
+  margin-bottom: 0;
+}
+
+/* ARTISTS */
+.lineup-cards {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.lineup-card {
+  flex-basis: 100%;
+  position: relative;
+  color: var(--orange);
+  font-family: "DM Mono", system-ui, sans-serif;
+  font-size: 0.75rem;
+  border-radius: 1rem;
+  padding: 0.5rem 0.5rem;
+  background-color: var(--bg);
+}
+
+.lineup-card summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.lineup-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.lineup-card summary:focus-visible {
+  outline: 2px solid var(--card);
+  outline-offset: 2px;
+}
+
+.lineup-card h3 {
+  align-self: center;
+  font-family: "Archivo Black", system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
+  line-height: 1;
+  margin: 0;
+  color: var(--bg);
+  text-shadow: 0 0 2px var(--orange);
+  text-transform: uppercase;
+  -webkit-text-stroke: 0.75px var(--orange);
+}
+
+.headliner h3 {
+  font-size: 3rem;
+}
+
+.scene-time {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: right;
+}
+
+.lineup-card:active h3,
+.lineup-card:hover h3,
+.lineup-card:has(summary:focus-visible) h3,
+.lineup-card:has(details[open]) h3 {
+  color: var(--card);
+  filter: drop-shadow(0 0 7px var(--orange));
+}
+
+.lineup-card:has(details[open]) {
+  z-index: 1;
+  box-shadow: var(--glow);
+  background-image: var(--stripes);
+}
+
+.lineup-card p {
+  margin-top: 0;
+  color: var(--card);
+}
+
+.lineup-card .genre {
+  margin: 0 0 0.5rem;
+}
+
+.lineup-card .artist-info {
+  margin: 0.5rem 0 0.25rem;
+}
+
+@media (min-width: 768px) {
+  .lineup-card {
+    flex-basis: auto;
+    padding: 0.25rem 0.5rem;
+    font-size: 1rem;
+  }
+  .lineup-card summary {
+    justify-content: flex-start;
+  }
+  .lineup-info-title {
+    font-size: 1.5rem;
+  }
+  .lineup-info {
+    font-size: 1rem;
+    margin-top: 0.85rem;
+  }
+  .lineup-title {
+    font-size: 6rem;
+  }
+  .lineup-card h3 {
+    font-size: 3rem;
+  }
+  .headliner h3 {
+    font-size: 5rem;
+  }
+  .scene-time {
+    text-align: left;
+  }
+
+  .lineup-layout {
+    grid-template-columns: minmax(14rem, 20rem) 1fr;
+    align-items: start;
+  }
+
+  .lineup-card details[open]::details-content {
+    position: absolute;
+    top: calc(100% - 1px);
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 0.5rem 0.5rem;
+    background-color: var(--bg);
+    background-image: var(--stripes);
+    border-radius: 0 0 1rem 1rem;
+    box-shadow: var(--glow);
+    clip-path: inset(0 -60px -60px -60px);
+  }
+
+  .lineup-card:has(details[open]) {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+}
