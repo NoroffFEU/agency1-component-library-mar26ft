@@ -9,23 +9,33 @@ const sponsors = [
     {name: "midnatt_06", cls: "mono"},
 ];
 
-const track = document.getElementById('marqueeTrack');
-const marquee = document.getElementById('marquee');
+const track = document.getElementById('sponsorsTrack');
+const marquee = document.getElementById('sponsorsMarquee');
+const toggleButton = document.getElementById('sponsorsToggle');
 
-function addSponsors() {
+function addSponsors(isCopy) {
     sponsors.forEach((sponsor) => {
         const span = document.createElement('span');
-        span.classList.add('sponsor', `sponsor--${sponsor.cls}`);
+        span.classList.add('sponsors__item', `sponsors__item--${sponsor.cls}`);
         span.textContent = sponsor.name;
+
+        if (isCopy) {
+            span.setAttribute('aria-hidden', 'true');
+        }
+
         track.appendChild(span);
     });
 }
 
-if (track && marquee) {
-    marquee.addEventListener('click', () => {
-        marquee.classList.toggle('paused');
-    });
+function togglePause() {
+    const isPaused = marquee.classList.toggle('paused');
+    toggleButton.setAttribute('aria-pressed', isPaused);
+}
 
-    addSponsors();
-    addSponsors();
+if (track && marquee && toggleButton) {
+    addSponsors(false);
+    addSponsors(true);
+
+    marquee.addEventListener('click', togglePause);
+    toggleButton.addEventListener('click', togglePause);
 }
