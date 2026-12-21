@@ -1,0 +1,38 @@
+.sponsors {
+    position: relative; z-index: 1; background: var(--bg);
+    padding: clamp(48px, 7vw, 92px) 0; border-top: 1px solid rgba(255,242,234,.08);
+}
+.sponsors__label {
+    text-align: center; margin: 0 0 clamp(30px, 4vw, 50px);
+    font-family: "DM Mono", monospace; font-size: clamp(11px, 1.2vw, 13px);
+    letter-spacing: .32em; text-transform: uppercase; color: rgba(255,242,234,.5);
+}
+.marquee {
+    position: relative; overflow: hidden; cursor: pointer;
+    -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+            mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+.marquee__track {
+    display: flex; width: max-content; align-items: center;
+    gap: clamp(48px, 6vw, 104px);
+    animation: marqueeRTL 40s linear infinite;
+}
+.marquee:hover .marquee__track,
+.marquee.paused .marquee__track { animation-play-state: paused; }
+@keyframes marqueeRTL { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.sponsor {
+    white-space: nowrap; color: rgba(255,242,234,.6);
+    font-size: clamp(26px, 3.2vw, 42px); line-height: 1; letter-spacing: .01em;
+    transition: color .25s, filter .25s; user-select: none;
+}
+.marquee:hover .sponsor, .marquee.paused .sponsor { color: rgba(255,242,234,.45); }
+.sponsor:hover { color: #fff !important; filter: drop-shadow(0 0 12px rgba(255,122,51,.55)); }
+.sponsor--archivo { font-family: "Archivo Black", sans-serif; letter-spacing: -.01em; }
+.sponsor--oswald  { font-family: "Oswald", sans-serif; font-weight: 600; text-transform: uppercase; }
+.sponsor--mono    { font-family: "DM Mono", monospace; letter-spacing: .12em; }
+.sponsor--grotesk { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-style: italic; }
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee__track { animation: none; flex-wrap: wrap; justify-content: center; row-gap: 28px; width: auto; }
+}
